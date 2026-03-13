@@ -1,0 +1,72 @@
+[
+      {
+        "pregunta": "¿Cuál es el título del TFG de Jorge Valeriano Marín?",
+        "respuesta_real": "Sistema inteligente de monitorización y mantenimiento autónomo para piscifactorías con ESP32 y conectividad IoT",
+        "respuesta_generada": "El título del TFG de Jorge Valeriano Marín no se ha encontrado en los resultados."
+      },
+      {
+        "pregunta": "¿Quién es el autor del TFG VETTA sobre generación automática de problemas de escalada?",
+        "respuesta_real": "Israel Estero Agueda",
+        "respuesta_generada": "El autor del TFG \"VETTA\" es Israel Estero Agueda."
+      },
+      {
+        "pregunta": "¿Qué ODS están asociados al TFG con titulo Efectos de Gabor y plasticidad sináptica inhibitoria en SNN?",
+        "respuesta_real": "Energía asequible y no contaminante, Acción por el clima",
+        "respuesta_generada": "Los ODS asociados al TFG \"Efectos de Gabor y plasticidad sináptica inhibitoria en SNN\" son:\n\n* Trabajo decente crecimiento económico\n* Industria innovación infraestructura\n* Producción, consumo y responsables"
+      },
+      {
+        "pregunta": "¿En que fecha se publico el TFG con titulo Bots de Trading en Mercados Financieros?",
+        "respuesta_real": "2025-09-25",
+        "respuesta_generada": "La fecha de publicación del TFG con el título \"Bots de Trading en Mercados Financieros\" es 2025-09-25."
+      },
+      {
+        "pregunta": "¿Quién es el tutor del TFG con titulo Redes de tensores para aprendizaje automático?",
+        "respuesta_real": "Giannicola Scarpa",
+        "respuesta_generada": "El tutor del TFG con el título 'Redes de tensores para aprendizaje automático' es Giannicola Scarpa."
+      },
+      {
+        "pregunta": "¿Quién es el autor del TFG con titulo PowerPad: Aplicación para la gestión de conversaciones y notas con inteligencia artificial local mediante Ollama?",
+        "respuesta_real": "Bruno Camilo Grillo Cruz",
+        "respuesta_generada": "El autor del TFG con el título \"PowerPad: Aplicación para la gestión de conversaciones y notas con inteligencia artificial local mediante Ollama\" es Bruno Camilo Grillo Cruz."
+      },
+      {
+        "pregunta": "¿Qué asignaturas tiene el TFG dirigido por Jose Luis Lopez Presa y Alejandro Amorin Niño?",
+        "respuesta_real": "informatica",
+        "respuesta_generada": "Los temas de investigación del TFG dirigido por Jose Luis Lopez Presa y Alejandro Amorin Niño son informatica, deportes. \n\nLos autores del TFG son Andrea Iglesias Gordo y Jennifer Perez Benedi. \n\nNo tengo información sobre el director o las directoras del TFG.\n\nLa fecha no se menciona en los resultados devueltos por Qdrant Vector Store."
+      },
+      {
+        "pregunta": "¿Qué asignaturas tiene el TFG de Franco Busquets Castillo?",
+        "respuesta_real": "informatica",
+        "respuesta_generada": "{\"name\":\"Qdrant_Vector_Store\",\"parameters\":{\"input\": \"asignaturas del TFG dirigido por Franco Busquets Castillo\"}}"
+      },
+      {
+        "pregunta": "¿Cual es el departamento del TFG con titulo Generación de prendas de moda mediante IA generativa?",
+        "respuesta_real": "E.T.S.I de Sistemas Informáticos (UPM)",
+        "respuesta_generada": "El departamento del TFG con título \"Generación de prendas de moda mediante IA generativa\" es la Escuela Técnica Superior de Informática (E.T.S.I) de Sistemas Informáticos de la Universidad Politécnica de Madrid (UPM)."
+      },
+      {
+        "pregunta": "¿Cual es el link del TFG dirigido por Borja Bordel Sanchez?",
+        "respuesta_real": "Aplicación web para la gestión personal de metas",
+        "respuesta_generada": "Lo siento, pero no encontré resultados para el departamento del TFG con el título \"Generación de prendas de moda mediante IA generativa\"."
+      },
+      {
+        "pregunta": "¿Qué TFG analiza métodos de explicabilidad aplicados a deep learning en oncología?",
+        "respuesta_real": "Análisis Sistemático de Métodos de Explicabilidad Aplicados al Deep Learning en Oncología",
+        "respuesta_generada": "\"No he encontrado ningún TFG con esos criterios en la base de datos.\""
+      },
+      {
+        "pregunta": "¿Qué TFG propone un enfoque ligero para generar grafos de conocimiento a partir de texto sin usar LLMs?",
+        "respuesta_real": "Alternativa ligera a los LLMs en la Generación de Grafos de Conocimiento: Mejoras a partir de OpenIE",
+        "respuesta_generada": "{\"name\":\"Qdrant_Vector_Store\",\"parameters>{\"input\":\"\\u00e2nfo que TFG propone un enfoque ligero para generar grafos de conocimiento a part\u00edr de texto sin usar LLMs\"}}"
+      },
+      {
+        "pregunta": "¿Qué TFG incluye la generación automática de prendas de moda usando modelos GAN, VAE y difusión?",
+        "respuesta_real": "Generación de prendas de moda mediante IA generativa",
+        "respuesta_generada": "El TFG propone un enfoque ligero para generar grafos de conocimiento a partir de texto sin usar LLMs no se encuentra. Sin embargo, el TFG \"Generación de prendas de moda mediante IA generativa\" hace mención a diferentes modelos generativos como GAN, VAE y difusión, pero no proporciona información sobre la generación de grafos de conocimiento.\n\nEl TFG \"Explorando los límites de los modelos de difusión: generación de imagen y video con simulaciones de basura espacial\" presenta exploraciones en diferentes áreas del modelo de difusión."
+      },
+      {
+        "pregunta": "¿Qué TFG desarrolla un sistema para monitorizar parámetros críticos en piscifactorías usando IoT?",
+        "respuesta_real": "Sistema inteligente de monitorización y mantenimiento autónomo para piscifactorías con ESP32 y conectividad IoT",
+        "respuesta_generada": "El TFG \"Sistema inteligente de monitorización y mantenimiento autónomo para piscifactorías con ESP32 y conectividad IoT\" desarrolla un sistema para monitorizar parámetros críticos en piscifactorías utilizando sensores de IoT y una plataforma de conectividad HTTP.\n\nEl sistema utiliza un microcontrolador ESP32 para medir y transmitir datos en tiempo real, y se integra con la plataforma ThingsBoard para visualización y almacenamiento de datos. El sistema también cuenta con un modo operativo dual (access point y Wi-Fi client) para garantizar la conectividad y la seguridad.\n\nEl objetivo principal del sistema es optimizar la gestión de las piscifactorías reduciendo la intervención humana y mejorando la calidad del mantenimiento."
+      }
+]

@@ -1,0 +1,72 @@
+    [
+      {
+        "pregunta": "¿Cuál es el título del TFG de Jorge Valeriano Marín?",
+        "respuesta_real": "Sistema inteligente de monitorización y mantenimiento autónomo para piscifactorías con ESP32 y conectividad IoT",
+        "respuesta_generada": "El título del TFG de Jorge Valeriano Marín es \"Sistema inteligente de monitorización y mantenimiento autónomo para piscifactorías con ESP32 y conectividad IoT\"."
+      },
+      {
+        "pregunta": "¿Quién es el autor del TFG VETTA sobre generación automática de problemas de escalada?",
+        "respuesta_real": "Israel Estero Agueda",
+        "respuesta_generada": "El autor del TFG \"VETTA\" es Israel Estero Agueda."
+      },
+      {
+        "pregunta": "¿Qué ODS están asociados al TFG con titulo Efectos de Gabor y plasticidad sináptica inhibitoria en SNN?",
+        "respuesta_real": "Energía asequible y no contaminante, Acción por el clima",
+        "respuesta_generada": "{\"name\": \"Qdrant_Vector_Store\", \"parameters\": {\"input\": \"ODS está asociado al TFG con titulo Efectos de Gabor y plasticidad sináptica inhibitoria en SNN\"}}"
+      },
+      {
+        "pregunta": "¿En que fecha se publico el TFG con titulo Bots de Trading en Mercados Financieros?",
+        "respuesta_real": "2025-09-25",
+        "respuesta_generada": "El TFG con el título \"Bots de Trading en Mercados Financieros\" se publicó en el año 2025."
+      },
+      {
+        "pregunta": "¿Quién es el tutor del TFG con titulo Redes de tensores para aprendizaje automático?",
+        "respuesta_real": "Giannicola Scarpa",
+        "respuesta_generada": "El tutor del TFG con el título \"Redes de tensores para aprendizaje automático\" es Giannicola Scarpa."
+      },
+      {
+        "pregunta": "¿Quién es el autor del TFG con titulo PowerPad: Aplicación para la gestión de conversaciones y notas con inteligencia artificial local mediante Ollama?",
+        "respuesta_real": "Bruno Camilo Grillo Cruz",
+        "respuesta_generada": "{\"name\":\"Qdrant_Vector_Store\",\"parameters\":{\"input\":\"autor: Bruno Camilo Grillo Cruz\"}}"
+      },
+      {
+        "pregunta": "¿Qué asignaturas tiene el TFG dirigido por Jose Luis Lopez Presa y Alejandro Amorin Niño?",
+        "respuesta_real": "informatica",
+        "respuesta_generada": "El TFG dirigido por Jose Luis Lopez Presa y Alejandro Amorin Niño trata de la asignatura \"informática\"."
+      },
+      {
+        "pregunta": "¿Qué asignaturas tiene el TFG de Franco Busquets Castillo?",
+        "respuesta_real": "informatica",
+        "respuesta_generada": "El TFG de Franco Busquets Castillo trata de la asignatura \"informática\". También se relaciona con las ODS 9, Industria e Innovación y Infraestructura."
+      },
+      {
+        "pregunta": "¿Cual es el departamento del TFG con titulo Generación de prendas de moda mediante IA generativa?",
+        "respuesta_real": "E.T.S.I de Sistemas Informáticos (UPM)",
+        "respuesta_generada": "{\"name\":\"Qdrant_Vector_Store\",\"parameters\":{\"input\": \"TFG con titulo Generacion de prendas de moda mediante IA generativa\"}}"
+      },
+      {
+        "pregunta": "¿Cual es el link del TFG dirigido por Borja Bordel Sanchez?",
+        "respuesta_real": "Aplicación web para la gestión personal de metas",
+        "respuesta_generada": "{\"name\":\"Qdrant_Vector_Store\",\"parameters\":{\"input\":\"TFG dirigido por Borja Bordel Sanchez\"}}"
+      },
+      {
+        "pregunta": "¿Qué TFG analiza métodos de explicabilidad aplicados a deep learning en oncología?",
+        "respuesta_real": "Análisis Sistemático de Métodos de Explicabilidad Aplicados al Deep Learning en Oncología",
+        "respuesta_generada": "{\"name\":\"Qdrant_Vector_Store\",\"parameters\":{\"input\":\"TFG que analiza metodos de explicabilidad aplicados a deep learning en oncologia\"}}"
+      },
+      {
+        "pregunta": "¿Qué TFG propone un enfoque ligero para generar grafos de conocimiento a partir de texto sin usar LLMs?",
+        "respuesta_real": "Alternativa ligera a los LLMs en la Generación de Grafos de Conocimiento: Mejoras a partir de OpenIE",
+        "respuesta_generada": "El TFG que propone un enfoque ligero para generar grafos de conocimiento a partir de texto sin usar LLMs es \"Alternativa ligera a los LLMs en la Generación de Grafos de Conocimiento: Mejoras a partir de OpenIE\". Este proyecto propone una solución que integra la IA en el flujo de trabajo del usuario, sin comprometer la privacidad ni la seguridad de los datos."
+      },
+      {
+        "pregunta": "¿Qué TFG incluye la generación automática de prendas de moda usando modelos GAN, VAE y difusión?",
+        "respuesta_real": "Generación de prendas de moda mediante IA generativa",
+        "respuesta_generada": "{\"name\":\"Qdrant_Vector_Store\",\"parameters\":{\"input\":\"Generacion automatica de prendas de moda con modelos GAN, VAE y difusion\"}}"
+      },
+      {
+        "pregunta": "¿Qué TFG desarrolla un sistema para monitorizar parámetros críticos en piscifactorías usando IoT?",
+        "respuesta_real": "Sistema inteligente de monitorización y mantenimiento autónomo para piscifactorías con ESP32 y conectividad IoT",
+        "respuesta_generada": "El título completo del TFG es: \"Sistema inteligente de monitorización y mantenimiento autónomo para piscifactorías con ESP32 y conectividad IoT\". La URL del documento es: https://oa.upm.es/91784 y también se puede acceder a la versión PDF en la misma página."
+      }
+    ]
